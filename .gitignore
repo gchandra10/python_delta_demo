@@ -1,0 +1,4 @@
+delta_table/*
+parquet_table/*
+poetry.lock
+uv.lock
